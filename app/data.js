@@ -19,7 +19,7 @@ export const deals = [
     url: "https://www.amazon.com/s?k=Apple+AirPods+Pro+3",
     checked: "2026-11-27T07:00:00Z",
     source: "Black Friday Deals Diary, 27 Nov 2026; USA Today Black Friday roundup, 27 Nov 2026",
-    why: "Lowest price reported today by three trackers; $20 cheaper than yesterday.",
+    why: "40% off — $100 below list on the new AirPods Pro 3.",
   },
   {
     id: "sony-xm5",
